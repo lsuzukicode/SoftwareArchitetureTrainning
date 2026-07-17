@@ -1,0 +1,11 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/BackEnd/.vs
+/BackEnd/src/AppFinanceControll.Api/obj
+/BackEnd/src/AppFinanceControll.Api/Properties
+/BackEnd/src/AppFinanceControll.Application/obj
+/BackEnd/src/AppFinanceControll.Domain/obj
+/BackEnd/src/AppFinanceControll.Infrastructure/obj
+/BackEnd/src/AppFinanceControll.IoC/obj
